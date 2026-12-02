@@ -1,9 +1,7 @@
-AUCOEURDEHAU — REFINED WEBSITE UPDATE / LOCAL PREVIEW
+UPDATE ONLY
 
-1. Extract the whole ZIP into a folder. Open index.html in Safari or Chrome, not inside the ZIP preview.
-2. The CSS, gallery interaction, new RUZA, GERMANIER, freelance and press assets are included. Legacy photos and the existing homepage film are not bundled; local previews try the published website if those files are missing. Internet access is needed for legacy media and embedded YouTube videos.
-3. For deployment, merge these files into the EXISTING GitHub repository. Do not delete or replace the whole images or videos directories; preserve their contents. Existing old images and homepage film will be used.
-4. This package does not replace existing portfolio-film.mp4.
-5. For an entirely offline copy, merge with the existing repository before opening index.html.
+This package includes only the latest requested changes:
+1. RUZA cover image in Selected Works updated.
+2. YouTube embeds fixed so they no longer auto-play automatically.
 
-6. This revision adds works.html; Home shows only the two featured projects, while Works includes all five project entries. RUZA now uses 33 uncropped photographs in editorial rows.
+Replace these files inside your existing website folder and keep the rest of the site unchanged.
