@@ -1,0 +1,61 @@
+nav a:hover,nav a[aria-current],.contact-page a:hover{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:680px){
+ header{flex-direction:column;align-items:flex-start;gap:14px;padding-block:16px}
+ header nav{width:100%;justify-content:space-between;gap:5px;font-size:clamp(13px,3.9vw,16px)}
+}
+.mast,.caption{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.mast{padding:clamp(26px,4vw,52px) 0;flex-wrap:wrap}
+.mast h1,.caption h2{margin:0;letter-spacing:-.045em}
+.mast p,.caption p{margin:0}
+.project{display:block;min-width:0;text-decoration:none;padding-bottom:clamp(26px,4vw,54px)}
+.photos{display:grid;gap:clamp(4px,.7vw,10px);overflow:hidden}
+.feature .photos{grid-template-columns:1.5fr .8fr;aspect-ratio:2.3}
+.reverse .photos{grid-template-columns:.8fr 1.455fr;aspect-ratio:2.255}
+.photos img{width:100%;height:100%;min-height:0;object-fit:cover}
+.photos{grid-template-rows:minmax(0,1fr)}
+.caption{align-items:center;padding-top:18px}
+.caption h2{font-size:clamp(26px,3.7vw,49px);margin-top:6px}
+.caption span{font-size:clamp(22px,3vw,36px)}
+.project:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,3vw,40px);border-top:1px solid #ccc;padding:4% 10% 0}
+.small .photos{aspect-ratio:4/5}
+.small h2,.last h2{font-size:clamp(23px,3vw,38px)}
+.last{display:flex;align-items:center;gap:4%;padding-block:28px;border-block:1px solid #ccc}
+.last .photos{width:17%;aspect-ratio:4/5}
+.last .caption{flex:1;padding:0}
+.contact-page section{padding-block:clamp(38px,5vw,65px)}
+.contact-page :is(h1,h2,p){margin:0 0 20px}
+.contact-page h1{font-size:clamp(47px,9vw,130px);line-height:.98;letter-spacing:-.06em}
+.contact-page h2{font-size:clamp(32px,5vw,65px);letter-spacing:-.05em}
+.contact-page p:not(.eyebrow){max-width:680px;color:#50504c}
+.contact-page a{text-decoration:none;color:#20201e}
+.opinion-page{min-height:65vh}
+.opinion-page details{border-block:1px solid #ccc}
+.opinion-page summary{display:grid;grid-template-columns:20% 1fr auto;gap:12px;align-items:center;cursor:pointer;padding:32px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+.opinion-page summary:after{content:'+';font:30px Georgia}
+.opinion-page details[open] summary:after{content:'−'}
+.essay-title{font:clamp(28px,3.7vw,50px)/1.1 Georgia;letter-spacing:-.04em}
+.opinion-page article{margin:0 0 48px calc(20% + 12px);max-width:60ch;font:clamp(19px,1.7vw,22px)/1.6 Georgia}
+@media(max-width:700px){
+ .pair{padding:26px 0 0}
+ .works-page .eyebrow{font-size:10px;letter-spacing:1px}
+ .caption{padding-top:12px}
+ .small .caption span{display:none}
+ .small .eyebrow{min-height:3.3em}
+ .small h2{font-size:clamp(18px,5.3vw,26px)}
+ .last .photos{width:26%}
+ .last .caption span{display:none}
+ .opinion-page summary{grid-template-columns:1fr auto}
+ .opinion-page .eyebrow{grid-column:1/-1}
+ .opinion-page article{margin-left:0}
+}
+@media(max-width:520px){
+ .feature .photos{aspect-ratio:1.47;grid-template-columns:1.55fr 1fr}
+ .reverse .photos{grid-template-columns:1fr 1.55fr}
+ .feature:not(.reverse) img:first-child{object-position:36% center}
+ .mast{display:block}
+ .mast p{margin-top:10px}
+}
+.small img{object-position:50% 12%}
+.jump{width:1em;height:1em;vertical-align:-.08em}
